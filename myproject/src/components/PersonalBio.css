@@ -1,0 +1,27 @@
+.personal-bio {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #0ea5a4;
+  border-radius: 12px;
+  background-color: #f9fafb;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.personal-bio__name {
+  font-size: 1.6rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.personal-bio__age {
+  font-weight: bold;
+  color: #334155;
+  margin: 0 0 10px 0;
+}
+
+.personal-bio__bio {
+  color: #475569;
+  line-height: 1.5;
+}
